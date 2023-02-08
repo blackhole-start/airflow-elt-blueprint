@@ -8,7 +8,7 @@ from airflow.operators.bash import BashOperator
     schedule=None,
     catchup=False
 )
-def test_dag():
+def TOOL_TEST_DAG():
 
     @task
     def duckdb_testing():
@@ -23,4 +23,4 @@ def test_dag():
 
     duckdb_testing() >> run_streamlit_test
 
-test_dag()
+TOOL_TEST_DAG()
